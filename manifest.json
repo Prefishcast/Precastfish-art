@@ -1,0 +1,73 @@
+{
+ "built": "2026-12-05",
+ "platforms": {
+  "XBOX360": {
+   "games": 5809,
+   "bytes": 708731
+  },
+  "N3DS": {
+   "games": 1695,
+   "bytes": 291793
+  },
+  "N64": {
+   "games": 800,
+   "bytes": 159532
+  },
+  "NDS": {
+   "games": 4554,
+   "bytes": 994278
+  },
+  "NES": {
+   "games": 3756,
+   "bytes": 675473
+  },
+  "GB": {
+   "games": 1595,
+   "bytes": 288699
+  },
+  "GBA": {
+   "games": 2352,
+   "bytes": 481495
+  },
+  "GC": {
+   "games": 803,
+   "bytes": 194376
+  },
+  "SWITCH": {
+   "games": 5951,
+   "bytes": 724441
+  },
+  "WII": {
+   "games": 2280,
+   "bytes": 524433
+  },
+  "WIIU": {
+   "games": 799,
+   "bytes": 101346
+  },
+  "DC": {
+   "games": 917,
+   "bytes": 202749
+  },
+  "GEN": {
+   "games": 2201,
+   "bytes": 438846
+  },
+  "PS1": {
+   "games": 4636,
+   "bytes": 1105399
+  },
+  "PS2": {
+   "games": 4743,
+   "bytes": 1082965
+  },
+  "PSP": {
+   "games": 2027,
+   "bytes": 366840
+  },
+  "SNES": {
+   "games": 2938,
+   "bytes": 602976
+  }
+ }
+}
